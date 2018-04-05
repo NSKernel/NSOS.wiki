@@ -1,6 +1,6 @@
 Welcome to the wiki page of NS/OS.
 
-In this wiki, you can get useful information of NS/OS from building it, using it and even hacking it. Note that the OS is still on the go and by now it is not yet an *OS*.
+In this wiki, you can get useful information of NS/OS from building it, using it to even hacking it. Note that the OS is still on the go and by now it is not yet an *OS*.
 
 ## What is NS/OS
 
