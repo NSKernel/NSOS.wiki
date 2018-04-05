@@ -19,4 +19,6 @@ The intended function of NS/OS is to be a fully featured OS but now it is just n
 
 ## Get started with NS/OS and this wiki
 
-I will be continuing adding new pages to this wiki. A suggested order of reading and learning NS/OS is by starting from building it and using it.
+I will be continuing adding new pages to this wiki. A suggested order of reading and learning NS/OS is by starting from building it and using it. Here is a list of pages in the suggested order:
+* [Building NS/OS](https://github.com/NSKernel/NSOS/wiki/Building-NS-OS)
+
